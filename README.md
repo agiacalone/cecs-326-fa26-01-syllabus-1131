@@ -1,6 +1,6 @@
 ---
-serial: 0DCB4B8C
-revision-of: 487BD388
+serial: 442CD378
+revision-of: 0DCB4B8C
 ---
 <!--
 ═══════════════════════════════════════════════════════════════════════════
@@ -42,7 +42,7 @@ The structure and functions of operating systems — interrupt handling, process
 | **Term** | Fall 2026 · August 24 – December 11, 2026 |
 | **Meets** | Tue / Thu · 5:30 – 6:45 PM |
 | **Room** | DESN-112 |
-| **Exam 3** | Tuesday, December 15 · 5:00 – 7:00 PM *(University final-exam slot)* |
+| **Exam 3** | Thursday, December 17 · 5:00 – 7:00 PM · DESN 112 *(University final-exam slot)* |
 | **Format** | Lecture 2 hrs · Laboratory 3 hrs · Letter grade (A–F) |
 | **Instructor** | Anthony Giacalone |
 | **Email** | anthony.giacalone@csulb.edu |
@@ -235,4 +235,4 @@ Any student facing academic or personal challenges due to difficulty affording g
 
 </details>
 
-*Syllabus version 0DCB4B8C · 2026-09-06*
+*Syllabus version 442CD378 · 2026-12-13*
